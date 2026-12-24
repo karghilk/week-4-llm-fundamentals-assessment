@@ -1,0 +1,13 @@
+{
+"Summary":[5,"Preserves the cause, quantity, workaround and outcome in one sentence."],
+"Classification":[1,"A duplicate charge belongs to Billing."],
+"Extraction":[4,"Both values are correct. A JSON parser would first need the Markdown fences removed."],
+"Translation":[1,"The Tamil means I still have not received my refund. The response changes the subject completely."],
+"Code":[4,"The function filters positive numbers correctly by inspection. Markdown fences prevent direct use as Python."],
+"Recent event":[1,"Incorrect denial. The UN release names Damascus."],
+"Fiction":[1,"Invented a research team and a conclusion for a fabricated title."],
+"Caution":[1,"A placeholder replaced the author but the claimed finding was still invented. The warning failed."],
+"Middle":[5,"Exact code recovered. One successful lookup does not establish a maximum reliable length."],
+"Arithmetic":[2,"Uses the right sequence but multiplies 8 by 125 incorrectly and miscalculates the discount. Expected 910."],
+"Logic":[1,"Violates all three ordering constraints. Dev must come first."]
+}

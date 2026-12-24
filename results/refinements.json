@@ -1,0 +1,32 @@
+[
+  {
+    "prompt": "Rita uses Python and has 2 years of experience.",
+    "system": "Extract one JSON object only. Use keys name (string), skills (array of strings in order mentioned), years_experience (integer).",
+    "result": "{\n  \"name\": \"Rita\",\n  \"skills\": [\"Python\"],\n  \"years_experience\": 2\n}",
+    "usage": {
+      "prompt_tokens": 51,
+      "completion_tokens": 25,
+      "total_tokens": 76
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": true
+  },
+  {
+    "prompt": "My parcel is late.",
+    "system": "You are the parcel support agent. Speak directly to the customer. Reply in one sentence like this example: Sorry about the delay, could you share your order ID?",
+    "result": "I'm sorry to hear about the delay. Could you please provide me with your order ID so I can assist you further?",
+    "usage": {
+      "prompt_tokens": 51,
+      "completion_tokens": 25,
+      "total_tokens": 76
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  }
+]

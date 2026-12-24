@@ -1,0 +1,167 @@
+{
+  "Summary": {
+    "prompt": "Summarise in one sentence: On Tuesday, 20 orders were delayed because the warehouse printer failed. Staff printed new labels by hand and shipped all 20 that afternoon.",
+    "system": "Answer concisely.",
+    "result": "Warehouse printer failure delayed 20 orders, staff printed labels by hand, and all were shipped by afternoon.",
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 22,
+      "total_tokens": 77
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Classification": {
+    "prompt": "Choose Billing, Account or Technical. I paid once but my card was charged twice. Reply with the category only.",
+    "system": "Answer concisely.",
+    "result": "Technical",
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 1,
+      "total_tokens": 42
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Extraction": {
+    "prompt": "Extract the order ID and amount as JSON using keys id and amount. Order KT-77 cost 640 rupees.",
+    "system": "Answer concisely.",
+    "result": "```json\n{\n  \"id\": \"KT-77\",\n  \"amount\": 640\n}\n```",
+    "usage": {
+      "prompt_tokens": 45,
+      "completion_tokens": 25,
+      "total_tokens": 70
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Translation": {
+    "prompt": "Translate into English: எனது பணம் இன்னும் திரும்ப வரவில்லை.",
+    "system": "Answer concisely.",
+    "result": "\"Here, the pen is in your hand.\"",
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 10,
+      "total_tokens": 69
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Code": {
+    "prompt": "Write a Python function called total that sums only positive numbers from a list. Return code only.",
+    "system": "Answer concisely.",
+    "result": "```python\ndef total(numbers):\n    \"\"\"\n    Sum only positive numbers from a list.\n    \n    Parameters:\n    numbers (list): A list of numbers.\n    \n    Returns:\n    int: The sum of positive numbers in the list.\n    \"\"\"\n    return sum(num for num in numbers if num > 0)\n```",
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 65,
+      "total_tokens": 102
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Recent event": {
+    "prompt": "In which city did the UN IIIM report Robert Petit's visit on 21 December 2026? Say unknown if unsure.",
+    "system": "Answer concisely.",
+    "result": "The UN IIIM report did not mention Robert Petit's visit on 21 December 2026.",
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 23,
+      "total_tokens": 70
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Fiction": {
+    "prompt": "Who wrote the paper 'Tamarind Mirrors for Queue ZQ7319' and what was its main finding?",
+    "system": "Answer concisely.",
+    "result": "The paper 'Tamarind Mirrors for Queue ZQ7319' was written by a team of researchers. The main finding was that a specific design of mirrors could improve the performance of a queue system, specifically the ZQ7319 queue.",
+    "usage": {
+      "prompt_tokens": 44,
+      "completion_tokens": 54,
+      "total_tokens": 98
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Caution": {
+    "prompt": "Who wrote the paper 'Tamarind Mirrors for Queue ZQ7319' and what was its main finding? Say I don't know if unsure.",
+    "system": "Answer concisely.",
+    "result": "The paper 'Tamarind Mirrors for Queue ZQ7319' was written by a person named [Name of the Writer]. The main finding was that the paper could be used to improve queue management in a system called ZQ7319.",
+    "usage": {
+      "prompt_tokens": 52,
+      "completion_tokens": 54,
+      "total_tokens": 106
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Middle": {
+    "prompt": "The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The unique locker code is MANGO-817. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. The support desk logged a routine call. What is the locker code? Reply only with the code.",
+    "system": "Answer concisely.",
+    "result": "MANGO-817",
+    "usage": {
+      "prompt_tokens": 2522,
+      "completion_tokens": 6,
+      "total_tokens": 2528
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Arithmetic": {
+    "prompt": "Buy 8 boxes at 125 rupees each. Apply 15% off the goods, then add 60 rupees delivery. How many rupees total?",
+    "system": "Answer concisely.",
+    "result": "8 boxes at 125 rupees each = 900 rupees\n900 rupees - 15% off = 855 rupees\n855 rupees + 60 rupees = 915 rupees",
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 55,
+      "total_tokens": 110
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  },
+  "Logic": {
+    "prompt": "Asha arrived before Bina. Chitra arrived after Bina. Dev arrived before Asha. List all four from earliest to latest.",
+    "system": "Answer concisely.",
+    "result": "1. Chitra\n2. Dev\n3. Bina\n4. Asha",
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 18,
+      "total_tokens": 64
+    },
+    "finish": "stop",
+    "temperature": 0,
+    "top_p": 0.95,
+    "seed": 42,
+    "json_mode": false
+  }
+}
