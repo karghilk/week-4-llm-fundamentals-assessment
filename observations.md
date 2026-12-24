@@ -1,19 +1,13 @@
-### Findings from the recorded run
+### Findings from the Windows run
 
-**Routing.** Basic, structured and few-shot prompts matched both fields on 0, 4 and 6 of 15 tickets respectively. The best prompt recognised 11 categories but only 8 priorities. It labelled a blurry logo Technical/Medium instead of Technical/Low. Keep manual triage until a larger, independently labelled test set demonstrates acceptable performance.
+**Ticket routing.** The basic prompt got both fields right once in 15 trials. Explicit rules raised that to 2, and three examples raised it to 5. The few-shot version recognised 11 categories but only 7 priorities. It assigned Low to a payment failure that stopped all sales. Keep a human reviewer for urgent cases and check for full outages before routing.
 
-**Extraction.** Both modes produced five valid, exact answers. These short, explicit resumes leave little room to measure an advantage. Test missing dates, overlapping jobs and multiple names before relying on the extractor.
+**Resume extraction.** Both formats returned all five records correctly. The five short resumes contained explicit experience values. Test missing dates, overlapping roles and ambiguous skills before deciding whether JSON mode improves reliability. Keep Pydantic checks for either mode.
 
-**Arithmetic.** Hand review of numerical answers gives 2/5 direct versus 3/5 with the added instruction. Requiring the requested final marker reduces these to 1/5 and 2/5. The direct distance answer and the step-prompt bag answer were numerically correct without the marker. One small paired run cannot establish a general improvement.
+**Word problems.** Both prompts passed 1 of 5 strict checks. Only the cups problem passed directly and only the train problem passed with the extra instruction. The direct train response in the console gives 185 km but omits the required final marker. The strict score combines numerical accuracy and formatting. Some console responses were truncated, so a separate overall numerical score cannot be verified here.
 
-Problem | Calculation | Direct answer | Step prompt answer
----|---|---:|---:
-Cups | 6 × 8 − 13 = 35 | 35 | 1
-Bill | (720 − 120) ÷ 3 = 200 | 240 | 240
-Train | 60 × 2.5 + 35 = 185 | 185 | 185
-Bag | 900 × 0.8 + 30 = 750 | 876 | 750
-Tank | 80 × 0.75 + 12 = 72 | 22 | 72
+**Sampling.** At top-p 0.95, temperature 0 repeated one slogan five times. Temperatures 0.7 and 1.2 each produced five different slogans. One response at 1.2 included an unrelated 404 error. At temperature 0.7, reducing top-p from 0.95 to 0.3 reduced unique replies from five to four and every reply started with the same two words. For draft slogans, start at 0.7 and 0.95 and review for relevance.
 
-**Sampling.** Greedy decoding gave two distinct replies, with the same wording repeated four times. Do not assume perfect reproducibility. Both higher temperatures gave five unique replies, though 1.2 drifted into donation slogans. At temperature 0.7, top-p 0.3 repeated the same opening in all five replies. At 0.95 the sentence structures varied more. For creative drafts try 0.7 and 0.95 with review.
+**Prompt repairs.** A fixed label list changed generic card advice into the correct Billing label. Naming the resume fields recovered the values but left a fenced array. The follow-up with JSON mode and a single-object instruction produced the required object. A support role and example changed delivery instructions into a direct apology and order ID request. The reply still used two sentences and exceeded the word limit.
 
-**Rewrites.** Naming the labels turned generic advice into a usable Billing prediction. Specifying the resume keys recovered all fields, but the model wrapped an array in Markdown. A clearer object instruction plus JSON mode produced the required object. The delivery rewrite requested an ID but initially produced instructions for an agent. Adding a role and an example yielded a direct apology and ID request, though it still exceeded the one-sentence limit. These follow-ups changed multiple factors, so they cannot isolate the effect of one change.
+**Recommendation.** Pilot extraction with validation and human review. Keep refund calculations in tested code. The model recovered the hidden code, but the caution prompt did not stop it inventing a research finding. Verify factual answers against approved sources.

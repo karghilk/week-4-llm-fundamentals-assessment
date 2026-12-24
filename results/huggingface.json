@@ -1,7 +1,7 @@
 {
   "mask": "The capital of France is [MASK].",
   "bert": {
-    "score": 0.41678863763809204,
+    "score": 0.4167892336845398,
     "token": 3000,
     "token_str": "paris",
     "sequence": "the capital of france is paris."

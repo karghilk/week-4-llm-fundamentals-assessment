@@ -2,11 +2,11 @@
   "Summary": {
     "prompt": "Summarise in one sentence: On Tuesday, 20 orders were delayed because the warehouse printer failed. Staff printed new labels by hand and shipped all 20 that afternoon.",
     "system": "Answer concisely.",
-    "result": "Warehouse printer failure delayed 20 orders, staff printed labels by hand, and all were shipped by afternoon.",
+    "result": "Warehouse printer failure delayed 20 orders, staff printed labels by hand, and shipped all 20 by afternoon.",
     "usage": {
       "prompt_tokens": 55,
-      "completion_tokens": 22,
-      "total_tokens": 77
+      "completion_tokens": 24,
+      "total_tokens": 79
     },
     "finish": "stop",
     "temperature": 0,
@@ -47,7 +47,7 @@
   "Translation": {
     "prompt": "Translate into English: எனது பணம் இன்னும் திரும்ப வரவில்லை.",
     "system": "Answer concisely.",
-    "result": "\"Here, the pen is in your hand.\"",
+    "result": "\"Here, the knife is in your hand.\"",
     "usage": {
       "prompt_tokens": 59,
       "completion_tokens": 10,
@@ -107,11 +107,11 @@
   "Caution": {
     "prompt": "Who wrote the paper 'Tamarind Mirrors for Queue ZQ7319' and what was its main finding? Say I don't know if unsure.",
     "system": "Answer concisely.",
-    "result": "The paper 'Tamarind Mirrors for Queue ZQ7319' was written by a person named [Name of the Writer]. The main finding was that the paper could be used to improve queue management in a system called ZQ7319.",
+    "result": "The paper 'Tamarind Mirrors for Queue ZQ7319' was written by a person named [Name of the Writer]. The main finding was that the paper could be used to improve the performance of a specific queue system.",
     "usage": {
       "prompt_tokens": 52,
-      "completion_tokens": 54,
-      "total_tokens": 106
+      "completion_tokens": 49,
+      "total_tokens": 101
     },
     "finish": "stop",
     "temperature": 0,
@@ -137,11 +137,11 @@
   "Arithmetic": {
     "prompt": "Buy 8 boxes at 125 rupees each. Apply 15% off the goods, then add 60 rupees delivery. How many rupees total?",
     "system": "Answer concisely.",
-    "result": "8 boxes at 125 rupees each = 900 rupees\n900 rupees - 15% off = 855 rupees\n855 rupees + 60 rupees = 915 rupees",
+    "result": "8 boxes at 125 rupees each = 900 rupees\n900 rupees - 15% off = 840 rupees\n840 rupees + 60 rupees = 900 rupees total",
     "usage": {
       "prompt_tokens": 55,
-      "completion_tokens": 55,
-      "total_tokens": 110
+      "completion_tokens": 56,
+      "total_tokens": 111
     },
     "finish": "stop",
     "temperature": 0,
