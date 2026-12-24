@@ -1,0 +1,11 @@
+test_attention (test_lab.LabTests.test_attention) ... ok
+test_cost (test_lab.LabTests.test_cost) ... ok
+test_data (test_lab.LabTests.test_data) ... ok
+test_positions (test_lab.LabTests.test_positions) ... ok
+test_schema (test_lab.LabTests.test_schema) ... ok
+test_stability (test_lab.LabTests.test_stability) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
