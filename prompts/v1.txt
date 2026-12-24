@@ -1,0 +1,1 @@
+Classify the ticket. Reply only Category|Priority. Categories: Billing, Technical, Account. Priorities: High, Medium, Low.
