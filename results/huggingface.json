@@ -1,0 +1,13 @@
+{
+  "mask": "The capital of France is [MASK].",
+  "bert": {
+    "score": 0.41678863763809204,
+    "token": 3000,
+    "token_str": "paris",
+    "sequence": "the capital of france is paris."
+  },
+  "prefix": "The customer called because",
+  "gpt2": {
+    "generated_text": "The customer called because he was worried about the safety of his dog.\n\n\"I was like, 'What the"
+  }
+}
